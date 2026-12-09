@@ -5,13 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Psicólogo clínico en Santiago Centro · Terapia online y evaluación bariátrica | Jesús Paz</title>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZZGGDZ8GW"></script>
+<!-- Google Analytics: se carga solo si la persona acepta cookies (assets/consentimiento.js) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NZZGGDZ8GW');
 </script>
+<script src="/assets/consentimiento.js" defer></script>
 <meta name="description" content="Jesús Paz, psicólogo clínico en Santiago Centro. Terapia online y presencial para ansiedad, depresión y pareja, con enfoque cognitivo-conductual. Evaluación psicológica para cirugía bariátrica.">
 <link rel="canonical" href="https://psicologojesuspaz.cl/">
 <meta property="og:type" content="website">
@@ -1022,7 +1021,7 @@
         <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a4">—</span></span></div>
       </button>
     </div>
-    <div class="blog-note">Este espacio se actualiza de forma periódica con contenido nuevo. Haz clic en una tarjeta para leer la nota completa. <a href="#" id="archiveLink" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver artículos anteriores →</a></div>
+    <div class="blog-note">Este espacio se actualiza de forma periódica con contenido nuevo. Haz clic en una tarjeta para leer la nota completa. <a href="#" id="archiveLink" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver artículos anteriores →</a> · <a href="/articulos/" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver todos en su propia página →</a></div>
   </div>
 </section>
 
@@ -1145,6 +1144,7 @@
       <span>© 2026 Jesús Paz — Psicólogo clínico</span>
       <span style="display:flex; gap:16px; align-items:center;">
         <a href="#" id="privacyLink" style="text-decoration:underline;">Política de privacidad</a>
+        <a href="#" onclick="abrirConsentimientoCookies(); return false;" style="text-decoration:underline;">Configurar cookies</a>
         <span>Atención confidencial · Online y presencial</span>
       </span>
     </div>
@@ -1247,15 +1247,23 @@
       "<strong>Confidencialidad profesional</strong>",
       "Todo lo compartido durante las sesiones está protegido por el secreto profesional psicológico, conforme al Código de Ética Profesional del Colegio de Psicólogos de Chile. Esta información no se comparte con terceros, salvo obligación legal.",
       "<strong>Terceros involucrados</strong>",
-      "Para agendar horas se utiliza Reservo.cl. Para contacto directo se utiliza WhatsApp (Meta). El sitio también carga tipografías desde Google Fonts. Cada uno de estos servicios cuenta con su propia política de privacidad.",
+      "Para agendar horas se utiliza Reservo.cl. Para contacto directo se utiliza WhatsApp (Meta). El sitio también carga tipografías desde Google Fonts, muestra videos de YouTube (en su modo de privacidad mejorada) y una lista de reproducción de Spotify, y usa un contador externo (Abacus) para los \"me gusta\" de los artículos, que no recibe tu nombre ni datos de contacto. Cada uno de estos servicios cuenta con su propia política de privacidad.",
       "<strong>Cookies y publicidad</strong>",
-      "Este sitio no utiliza cookies propias de seguimiento. Si en el futuro se incorporan herramientas de análisis o campañas publicitarias, esta política se actualizará para reflejarlo.",
+      "Este sitio usa Google Analytics para obtener estadísticas de visitas (por ejemplo, cuántas personas entran y qué secciones leen), con el fin de mejorar su contenido. Estas cookies solo se activan si las aceptas en el aviso que aparece al entrar; si las rechazas, el sitio funciona igual. Puedes cambiar tu decisión en cualquier momento con el enlace \"Configurar cookies\" al pie de la página. No se usan cookies con fines publicitarios.",
+      "El sitio también guarda en tu navegador (almacenamiento local) tu preferencia de cookies y los artículos a los que diste \"me gusta\". Esta información queda solo en tu dispositivo.",
       "<strong>Tus derechos</strong>",
-      "De acuerdo con la Ley N° 19.628 sobre Protección de la Vida Privada, actualmente vigente en Chile, puedes solicitar acceso, rectificación o eliminación de tus datos personales. Desde el 1 de diciembre de 2026 estos derechos se amplían con la nueva Ley N° 21.719, que crea la Agencia de Protección de Datos Personales. Para ejercerlos, escríbeme directamente por WhatsApp.",
+      "De acuerdo con la Ley N° 19.628 sobre Protección de la Vida Privada, actualmente vigente en Chile, puedes solicitar acceso, rectificación o eliminación de tus datos personales. Estos derechos se ampliarán con la Ley N° 21.719, que crea la Agencia de Protección de Datos Personales y cuya entrada en vigencia quedó fijada para el 15 de octubre de 2027 (Ley N° 21.855). Para ejercerlos, escríbeme directamente por WhatsApp.",
       "<strong>Cambios a esta política</strong>",
-      "Esta política puede actualizarse periódicamente. Última actualización: julio de 2026."
+      "Esta política puede actualizarse periódicamente. Última actualización: diciembre de 2026."
     ]
   };
+
+  // Debe coincidir con slug() en scripts/generar-articulos.js
+  function slugArticulo(t) {
+    const s = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    return s.length <= 70 ? s : s.slice(0, s.lastIndexOf('-', 70));
+  }
 
   const overlay = document.getElementById('overlay');
   const modalContent = document.getElementById('modalContent');
@@ -1270,6 +1278,7 @@
       '<h3>' + data.title + '</h3>' +
       '<p style="font-style:italic; color:var(--text-soft); font-size:0.85rem; margin-top:-8px;">Por Jesús Paz, Psicólogo</p>' +
       data.body.map(p => '<p>' + p + '</p>').join('') +
+      '<p style="margin-top:6px;"><a href="/articulos/' + slugArticulo(data.title) + '/" style="text-decoration:underline; color:var(--emerald-deep); font-weight:600;">Abrir como página para compartir →</a></p>' +
       '<div class="like-row">' +
         '<button class="like-btn" id="modalLikeBtn" data-article="' + key + '">' +
           '<span class="heart">🤍</span><span>Me gusta</span> · <span id="modalLikeCount">—</span>' +
@@ -1400,6 +1409,9 @@
       privacyPolicy.body.map(p => '<p>' + p + '</p>').join('');
     overlay.classList.add('open');
   });
+  const abrirPrivacidadSiCorresponde = () => { if (location.hash === '#privacidad') document.getElementById('privacyLink').click(); };
+  abrirPrivacidadSiCorresponde();
+  window.addEventListener('hashchange', abrirPrivacidadSiCorresponde);
 </script>
 
 
