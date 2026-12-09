@@ -10,6 +10,11 @@ Este repositorio contiene la página web profesional de Jesús Orlando Paz Gonz�
 - Si una instrucción es ambigua o contradice estas reglas, no adivines: deja la duda escrita en el pull request y no publiques nada.
 - Haz el cambio mínimo necesario. No rediseñes ni reorganices secciones que no te pidieron.
 
+## Artículos y cookies
+
+- Los artículos se escriben solo en index.html (objeto `articles` y arreglo `articleOrder`). Después de agregar o editar uno, ejecuta siempre `node scripts/generar-articulos.js`: crea la página propia de cada artículo en /articulos/, el índice /articulos/ y actualiza sitemap.xml. Incluye esos archivos generados en el mismo pull request. No edites a mano los archivos dentro de /articulos/.
+- Google Analytics se carga solo con consentimiento (assets/consentimiento.js). No agregues scripts de seguimiento, píxeles ni servicios externos que usen cookies sin pasar por ese consentimiento y sin actualizar la política de privacidad.
+
 ## Identidad profesional (usar siempre igual)
 
 - Nombre: Jesús Orlando Paz González
