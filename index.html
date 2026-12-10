@@ -40,7 +40,23 @@
     "addressCountry": "CL"
   },
   "sameAs": ["https://instagram.com/psicologo.jesuspaz", "https://www.youtube.com/@PsicologoJesusPaz"],
-  "employee": {"@type": "Person", "name": "Jesús Paz", "jobTitle": "Psicólogo clínico"}
+  "employee": {
+    "@type": "Person",
+    "name": "Jesús Paz",
+    "jobTitle": "Psicólogo clínico",
+    "identifier": {"@type": "PropertyValue", "name": "Registro Nacional de Prestadores Individuales de Salud (Superintendencia de Salud)", "value": "752154"},
+    "knowsAbout": ["Terapia cognitivo-conductual", "Ansiedad", "Depresión", "Terapia de pareja", "Comunicación efectiva", "Autoestima", "Trastornos del sueño", "Evaluación psicológica para cirugía bariátrica"]
+  },
+  "availableLanguage": "es",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Psicoterapia individual online y presencial", "description": "Terapia cognitivo-conductual para ansiedad, depresión, autoestima, comunicación efectiva y trastornos del sueño."}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Terapia de pareja"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Evaluación psicológica para cirugía bariátrica"}}
+  ],
+  "potentialAction": [
+    {"@type": "ReserveAction", "name": "Agendar hora", "target": {"@type": "EntryPoint", "urlTemplate": "https://agendamiento.reservo.cl/makereserva/agenda/O0iebZL0601zQH063y452tL8y4C8qa", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]}},
+    {"@type": "CommunicateAction", "name": "Escribir por WhatsApp", "target": "https://wa.me/56942818448"}
+  ]
 }
 </script>
 <link rel="icon" href="/favicon.ico" sizes="any">
