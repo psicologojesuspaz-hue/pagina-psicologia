@@ -999,13 +999,6 @@
       </div>
     </div>
     <div class="blog-grid">
-      <button class="blog-card" data-article="a3">
-        <div class="blog-topic"><span class="tag">Bienestar</span>
-          <h4>Saborear lo bueno: la habilidad que casi nadie entrena</h4>
-        </div>
-        <p>No es solo evitar el malestar — es también aprender a quedarte con lo bueno.</p>
-        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a3">—</span></span></div>
-      </button>
       <button class="blog-card" data-article="a4">
         <div class="blog-topic"><span class="tag">Depresión</span>
           <h4>Depresión no es solo tristeza: las señales que se confunden con cansancio</h4>
@@ -1019,6 +1012,13 @@
         </div>
         <p>El alivio de dejarlo para mañana dura poco, y la próxima vez cuesta más.</p>
         <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a7">—</span></span></div>
+      </button>
+      <button class="blog-card" data-article="a8">
+        <div class="blog-topic"><span class="tag">Depresión</span>
+          <h4>Cuando el ánimo está bajo y hasta contestar un mensaje cuesta</h4>
+        </div>
+        <p>Alejarte de los demás no siempre es desinterés. A veces es el ánimo el que pesa.</p>
+        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a8">—</span></span></div>
       </button>
     </div>
     <div class="blog-note">Este espacio se actualiza de forma periódica con contenido nuevo. Haz clic en una tarjeta para leer la nota completa. <a href="#" id="archiveLink" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver artículos anteriores →</a> · <a href="/articulos/" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver todos en su propia página →</a></div>
@@ -1237,12 +1237,22 @@
         "Salir de ese círculo no exige lanzarte de golpe a lo que más te asusta. Ayuda más dar pasos pequeños: escribir solo el primer párrafo del correo, o hacer la llamada aunque estés nervioso. La idea no es esperar a que la ansiedad desaparezca, sino actuar con ella presente y notar que, con el tiempo, suele bajar.",
         "Si ves que evitas cada vez más cosas, o que la ansiedad ya te limita en el trabajo o en tus relaciones, conversarlo en terapia puede ayudarte a recuperar ese terreno paso a paso."
       ]
+    },
+    a8: {
+      tag: "Depresión",
+      title: "Cuando el ánimo está bajo y hasta contestar un mensaje cuesta",
+      body: [
+        "Te llega un mensaje de una amiga: \"¿Nos vemos el viernes?\". La quieres, pero contestar se siente como un esfuerzo enorme. Pasan los días, te da vergüenza la demora y ahora cuesta todavía más responder.",
+        "No siempre es desinterés. Cuando el ánimo está muy bajo, hasta lo simple pesa, y es fácil convencerte de que molestas o de que no tienes nada bueno que contar. Te alejas para descansar, pero mientras más te aíslas, más se suele apagar el ánimo.",
+        "No necesitas dar largas explicaciones ni volver a salir como antes. Puedes elegir a alguien de confianza y escribirle algo corto: \"He estado con poco ánimo, pero me alegra que me escribas\". O proponerle un café breve. La compañía también ayuda aunque hables poco.",
+        "Si llevas semanas aislándote o ya nada te entusiasma, conversarlo en terapia puede ayudarte a entender qué está pasando. Y si aparecen ideas de hacerte daño o de no querer vivir, busca ayuda de inmediato en un servicio de urgencia."
+      ]
     }
   };
 
   // Orden histórico de todos los artículos publicados (el más antiguo primero).
   // Los últimos 3 son los que se muestran como tarjetas destacadas; el resto queda en el archivo.
-  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7'];
+  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7', 'a8'];
   const featuredKeys = articleOrder.slice(-3);
   const archivedKeys = articleOrder.slice(0, -3);
 
