@@ -1015,26 +1015,26 @@
       </div>
     </div>
     <div class="blog-grid">
-      <button class="blog-card" data-article="a4">
-        <div class="blog-topic"><span class="tag">Depresión</span>
-          <h4>Depresión no es solo tristeza: las señales que se confunden con cansancio</h4>
-        </div>
-        <p>Muchas veces se interpreta como pereza, cuando en realidad pide atención.</p>
-        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a4">—</span></span></div>
-      </button>
-      <button class="blog-card" data-article="a7">
-        <div class="blog-topic"><span class="tag">Ansiedad</span>
-          <h4>Por qué postergar lo que te pone nervioso hace crecer la ansiedad</h4>
-        </div>
-        <p>El alivio de dejarlo para mañana dura poco, y la próxima vez cuesta más.</p>
-        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a7">—</span></span></div>
-      </button>
       <button class="blog-card" data-article="a8">
         <div class="blog-topic"><span class="tag">Depresión</span>
           <h4>Cuando el ánimo está bajo y hasta contestar un mensaje cuesta</h4>
         </div>
         <p>Alejarte de los demás no siempre es desinterés. A veces es el ánimo el que pesa.</p>
         <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a8">—</span></span></div>
+      </button>
+      <button class="blog-card" data-article="a9">
+        <div class="blog-topic"><span class="tag">Pareja</span>
+          <h4>Cuando en la pareja ya solo hablan de horarios, cuentas y pendientes</h4>
+        </div>
+        <p>No hay peleas, pero tampoco mucho más. A veces la rutina se come el espacio para mirarse.</p>
+        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a9">—</span></span></div>
+      </button>
+      <button class="blog-card" data-article="a10">
+        <div class="blog-topic"><span class="tag">Comunicación</span>
+          <h4>Cuando alguien te cuenta un problema y tú corres a darle soluciones</h4>
+        </div>
+        <p>A veces la otra persona no busca un consejo. Busca sentirse escuchada.</p>
+        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a10">—</span></span></div>
       </button>
     </div>
     <div class="blog-note">Este espacio se actualiza de forma periódica con contenido nuevo. Haz clic en una tarjeta para leer la nota completa. <a href="#" id="archiveLink" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver artículos anteriores →</a> · <a href="/articulos/" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver todos en su propia página →</a></div>
@@ -1263,12 +1263,32 @@
         "No necesitas dar largas explicaciones ni volver a salir como antes. Puedes elegir a alguien de confianza y escribirle algo corto: \"He estado con poco ánimo, pero me alegra que me escribas\". O proponerle un café breve. La compañía también ayuda aunque hables poco.",
         "Si llevas semanas aislándote o ya nada te entusiasma, conversarlo en terapia puede ayudarte a entender qué está pasando. Y si aparecen ideas de hacerte daño o de no querer vivir, busca ayuda de inmediato en un servicio de urgencia."
       ]
+    },
+    a9: {
+      tag: "Pareja",
+      title: "Cuando en la pareja ya solo hablan de horarios, cuentas y pendientes",
+      body: [
+        "Llegan a la casa, se preguntan quién compra el pan, revisan qué cuenta vence esta semana y cada uno toma su celular. No hay pelea, pero tampoco mucho más. Un día notas que hace tiempo no conversan de verdad.",
+        "Les pasa a muchas parejas, sobre todo con trabajo, hijos o cansancio acumulado. La relación empieza a funcionar como una oficina que organiza la casa. Eso no significa que se acabó el cariño. Significa que el tiempo juntos se llenó de tareas y quedó poco espacio para mirarse.",
+        "No hace falta un viaje ni una gran cena. Ayudan más los gestos pequeños y repetidos: un rato sin pantallas para contarse algo del día que no sea un pendiente, preguntar \"¿qué fue lo mejor de tu semana?\" o retomar algo que antes disfrutaban juntos.",
+        "Si cuando intentan acercarse aparecen reproches, distancia o silencios largos, la terapia de pareja puede darles un espacio para entender qué pasó y volver a encontrarse."
+      ]
+    },
+    a10: {
+      tag: "Comunicación",
+      title: "Cuando alguien te cuenta un problema y tú corres a darle soluciones",
+      body: [
+        "Un amigo te cuenta que tuvo un día pésimo en el trabajo. Antes de que termine, ya le estás diciendo qué debería hacer: hablar con su jefe o cambiarse de trabajo. Él se queda callado y la conversación se apaga. Tú solo querías ayudar.",
+        "Pasa seguido. Cuando alguien que quieres lo está pasando mal, cuesta verlo así y das un consejo rápido para arreglarlo. Pero muchas veces la otra persona no busca una solución. Necesita sentir que la escuchas. Si el consejo llega muy pronto, puede sonar a \"no es para tanto\".",
+        "Antes de aconsejar, quédate un momento en lo que te cuenta. Puedes decir \"qué día más pesado\" o \"entiendo que estés molesto\". Y si no sabes qué necesita, pregúntale: \"¿quieres ideas o prefieres que solo te escuche?\". Esa pregunta simple evita muchos malentendidos.",
+        "Si sientes que en tus relaciones cuesta conversar sin que alguien termine frustrado, la terapia puede ayudarte a encontrar formas de comunicarte con más calma y cercanía."
+      ]
     }
   };
 
   // Orden histórico de todos los artículos publicados (el más antiguo primero).
   // Los últimos 3 son los que se muestran como tarjetas destacadas; el resto queda en el archivo.
-  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7', 'a8'];
+  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7', 'a8', 'a9', 'a10'];
   const featuredKeys = articleOrder.slice(-3);
   const archivedKeys = articleOrder.slice(0, -3);
 
