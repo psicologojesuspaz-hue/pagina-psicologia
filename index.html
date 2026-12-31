@@ -1015,13 +1015,6 @@
       </div>
     </div>
     <div class="blog-grid">
-      <button class="blog-card" data-article="a8">
-        <div class="blog-topic"><span class="tag">Depresión</span>
-          <h4>Cuando el ánimo está bajo y hasta contestar un mensaje cuesta</h4>
-        </div>
-        <p>Alejarte de los demás no siempre es desinterés. A veces es el ánimo el que pesa.</p>
-        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a8">—</span></span></div>
-      </button>
       <button class="blog-card" data-article="a9">
         <div class="blog-topic"><span class="tag">Pareja</span>
           <h4>Cuando en la pareja ya solo hablan de horarios, cuentas y pendientes</h4>
@@ -1035,6 +1028,13 @@
         </div>
         <p>A veces la otra persona no busca un consejo. Busca sentirse escuchada.</p>
         <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a10">—</span></span></div>
+      </button>
+      <button class="blog-card" data-article="a11">
+        <div class="blog-topic"><span class="tag">Autoestima</span>
+          <h4>Cuando te hacen un elogio y lo primero que haces es quitarle valor</h4>
+        </div>
+        <p>Si descartas lo bueno y guardas lo malo, tu imagen de ti se arma solo con errores.</p>
+        <div class="blog-readmore">Leer más → <span class="like-mini">🤍 <span id="cardLikes-a11">—</span></span></div>
       </button>
     </div>
     <div class="blog-note">Este espacio se actualiza de forma periódica con contenido nuevo. Haz clic en una tarjeta para leer la nota completa. <a href="#" id="archiveLink" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver artículos anteriores →</a> · <a href="/articulos/" style="text-decoration:underline; color:var(--ink); font-weight:700;">Ver todos en su propia página →</a></div>
@@ -1283,12 +1283,22 @@
         "Antes de aconsejar, quédate un momento en lo que te cuenta. Puedes decir \"qué día más pesado\" o \"entiendo que estés molesto\". Y si no sabes qué necesita, pregúntale: \"¿quieres ideas o prefieres que solo te escuche?\". Esa pregunta simple evita muchos malentendidos.",
         "Si sientes que en tus relaciones cuesta conversar sin que alguien termine frustrado, la terapia puede ayudarte a encontrar formas de comunicarte con más calma y cercanía."
       ]
+    },
+    a11: {
+      tag: "Autoestima",
+      title: "Cuando te hacen un elogio y lo primero que haces es quitarle valor",
+      body: [
+        "En el trabajo te dicen que tu presentación quedó muy bien. Respondes rápido: \"No, si fue suerte\" o \"la verdad, me faltó mucho\". Cambias de tema y sigues. En cambio, un comentario negativo lo recuerdas por días.",
+        "Cuando por dentro sientes que no vales tanto, un elogio se siente raro, casi como si no fuera para ti. Por eso lo apartas. El problema es que, si descartas cada cosa buena y guardas cada error, la imagen que tienes de ti se arma solo con lo malo.",
+        "Puedes empezar con algo simple: cuando alguien te diga algo bueno, responde solo \"gracias\" y no agregues un \"pero\". Al principio puede incomodar. Y en la noche, anota algo que hiciste bien, aunque sea pequeño. No se trata de creerte perfecto, sino de mirarte con más justicia.",
+        "Si sientes que te cuesta reconocer cualquier logro propio o que te hablas con mucha dureza, conversarlo en terapia puede ayudarte a construir una mirada más amable sobre ti."
+      ]
     }
   };
 
   // Orden histórico de todos los artículos publicados (el más antiguo primero).
   // Los últimos 3 son los que se muestran como tarjetas destacadas; el resto queda en el archivo.
-  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7', 'a8', 'a9', 'a10'];
+  const articleOrder = ['a1', 'a5', 'a6', 'a2', 'a3', 'a4', 'a7', 'a8', 'a9', 'a10', 'a11'];
   const featuredKeys = articleOrder.slice(-3);
   const archivedKeys = articleOrder.slice(0, -3);
 
